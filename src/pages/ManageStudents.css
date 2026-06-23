@@ -1,0 +1,175 @@
+/* Main Container */
+.manage-container {
+  padding: 30px;
+  background: #f4f7fc;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Page Title */
+.manage-container h1 {
+  margin-bottom: 25px;
+  color: #1e293b;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* Search + Filter */
+.top-controls {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.top-controls input,
+.top-controls select {
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.top-controls input {
+  width: 320px;
+}
+
+.top-controls input:focus,
+.top-controls select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow-x: auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Table */
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+/* Header */
+.table-wrapper thead {
+  background: #1e3a8a;
+  color: #ffffff;
+}
+
+.table-wrapper th {
+  padding: 18px 16px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Rows */
+.table-wrapper td {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #374151;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.table-wrapper tbody tr {
+  transition: background 0.2s ease;
+}
+
+.table-wrapper tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Last Row Border */
+.table-wrapper tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Payment Status */
+.paid,
+.unpaid {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.paid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.unpaid {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Student Status */
+.status-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.approved {
+  background: #16a34a;
+}
+
+.status-badge.pending {
+  background: #f59e0b;
+}
+
+.status-badge.rejected {
+  background: #dc2626;
+}
+
+/* Loading Text */
+.loading-text {
+  text-align: center;
+  margin-top: 80px;
+  color: #475569;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* No Data Row */
+.table-wrapper tbody td[colspan] {
+  text-align: center;
+  padding: 30px;
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .manage-container {
+    padding: 20px;
+  }
+
+  .manage-container h1 {
+    font-size: 24px;
+  }
+
+  .top-controls {
+    flex-direction: column;
+  }
+
+  .top-controls input,
+  .top-controls select {
+    width: 100%;
+  }
+}

@@ -1,0 +1,29 @@
+.certificate-container {
+  padding: 25px;
+}
+
+.certificate-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.certificate-table th {
+  background: #7c3aed;
+  color: white;
+  padding: 14px;
+}
+
+.certificate-table td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+}
+
+.certificate-table button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}

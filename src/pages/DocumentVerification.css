@@ -1,0 +1,232 @@
+.verification-container{
+    min-height:100vh;
+    background:#f4f7fc;
+    padding:30px;
+}
+
+.verification-header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+}
+
+.verification-table{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#003366;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+.view-btn{
+    background:#2196f3;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.approve-btn{
+    background:green;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    margin-right:5px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.reject-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.approved{
+    color:green;
+    font-weight:bold;
+}
+
+.pending{
+    color:orange;
+    font-weight:bold;
+}
+
+.rejected{
+    color:red;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+    table{
+        font-size:14px;
+    }
+
+    .approve-btn,
+    .reject-btn{
+        margin:3px;
+    }
+}
+/* ================= ACTION BUTTON CONTAINER ================= */
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;  /* 👈 THIS MAKES VERTICAL ALIGNMENT */
+  gap: 8px;                /* space between buttons */
+  align-items: flex-start; /* align to left */
+}
+
+/* Keep your existing button styles */
+
+.approve-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100px;
+}
+
+.reject-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100px;
+}
+
+/* optional hover */
+.approve-btn:hover {
+  background-color: #218838;
+}
+
+.reject-btn:hover {
+  background-color: #c82333;
+}
+.action-buttons {
+  display: flex;
+  flex-direction: column;  /* 👈 makes vertical */
+  gap: 10px;
+}
+
+.action-buttons button {
+  display: block;   /* 👈 forces each button to new line */
+  width: 100px;
+}
+/* ================= FILTER BUTTON CONTAINER ================= */
+.verification-container button {
+  margin: 5px;
+}
+
+/* container styling (optional but nice) */
+.verification-container > div:nth-of-type(2) {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+/* ================= FILTER BUTTON STYLE ================= */
+.verification-container button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  background-color: #e0e0e0;
+  color: #333;
+  transition: 0.3s ease;
+}
+
+/* hover effect */
+.verification-container button:hover {
+  background-color: #cfcfcf;
+  transform: scale(1.05);
+}
+
+/* active filter button (you can manually apply class later if needed) */
+.verification-container button:focus {
+  background-color: #007bff;
+  color: white;
+}
+/* DOCUMENTS */
+.doc-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 200px;
+}
+
+.doc-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.doc-type {
+  font-weight: 600;
+}
+
+.doc-link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+/* ACTION BUTTONS */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.approve-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.reject-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}

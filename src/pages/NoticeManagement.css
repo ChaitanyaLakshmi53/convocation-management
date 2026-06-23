@@ -1,0 +1,55 @@
+.notice-container {
+  padding: 30px;
+}
+
+.notice-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.notice-form input,
+.notice-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.notice-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.notice-form button {
+  width: 180px;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.notice-list {
+  display: grid;
+  gap: 20px;
+}
+
+.notice-card {
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.delete-btn {
+  margin-top: 15px;
+  padding: 10px 16px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
